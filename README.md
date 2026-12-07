@@ -145,9 +145,5 @@ All scrapers run concurrently via `asyncio.gather()`. Results are deduplicated b
 
 ---
 
-<h2 align="center">License</h2>
 
-<p align="center">MIT</p>
-
-<p align="center">Built by <a href="https://github.com/aymenhmaidiwastaken">@aymenhmaidiwastaken</a></p>
 
